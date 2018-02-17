@@ -9,6 +9,6 @@ Failed to execute goal on project kafka-connect-storage-common-parent: Could not
 Kafka Connect Storage Common modules use a few dependencies which we sometimes use SNAPSHOT versions of. We do this during the development of a new release in order to build and test against new features. If you want to build a development version, you may need to build and install these dependencies to your local Maven repository in order to build the connector:
 
 * Kafka - clone https://github.com/apache/kafka/ and build with `gradle; ./gradlew installAll`
+* Common - clone https://github.com/confluentinc/common and build with `mvn install`
+* rest-utils - clone https://github.com/confluentinc/rest-utils and build with `mvn install`
 * Avro converter - clone https://github.com/confluentinc/schema-registry and build with `mvn install`
- * Depends on common library - clone https://github.com/confluentinc/common and build with `mvn install`
- * Depends on rest-utils library - clone https://github.com/confluentinc/rest-utils and build with `mvn install`
