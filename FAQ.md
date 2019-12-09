@@ -10,5 +10,8 @@ Kafka Connect Storage Common modules use a few dependencies which we sometimes u
 
 * Kafka - clone https://github.com/confluentinc/kafka/ and build with `gradle; ./gradlew installAll`
 * Common - clone https://github.com/confluentinc/common and build with `mvn install`
-* rest-utils - clone https://github.com/confluentinc/rest-utils and build with `mvn install`
+* Rest Utils - clone https://github.com/confluentinc/rest-utils and build with `mvn install`
 * Avro converter - clone https://github.com/confluentinc/schema-registry and build with `mvn install`
+
+Then, to build Kafka Connect Storage Common modules and make them available to storage sink connectors, do the same on the current repo: 
+* Kafka Connect Storage Common - clone https://github.com/confluentinc/kafka-connect-storage-common and build with `mvn install`
